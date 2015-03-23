@@ -7,7 +7,5 @@
 * [[Installation]]
 * [[Customization]]
 * [[Contributing]]
-* [[Roadmap]]
-* [[Credits]]
 * [[License]]
 * [[API]]
