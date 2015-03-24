@@ -1,6 +1,6 @@
-Welcome to the FluxCTRL wiki!
+__THIS IS A WORK IN PROGRESS, CHECK BACK SOON!__
 
-__Very early WIP, check back soon!__
+Welcome to the FluxCTRL wiki!
 
 This wiki and the application's [README] contain a lot of information. At times, even though
 we try our best, things might be incomplete or outdated. Just let us know :)
