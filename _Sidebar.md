@@ -5,6 +5,7 @@
 * [[Introduction]]
 * [[Requirements]]
 * [[Installation]]
+* [[Configuration]]
 * [[Customization]]
 * [[Contributing]]
 * [[License]]
