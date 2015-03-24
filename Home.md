@@ -1,5 +1,7 @@
 __THIS IS A WORK IN PROGRESS, CHECK BACK SOON!__
 
+---
+
 Welcome to the FluxCTRL wiki!
 
 This wiki and the application's [README] contain a lot of information. At times, even though
